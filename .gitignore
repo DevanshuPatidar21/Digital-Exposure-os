@@ -1,0 +1,16 @@
+# 🔒 Secrets
+.env
+.env.*
+
+# ⚛️ Node / React Frontend Ka Kachra
+**/node_modules/
+**/dist/
+**/build/
+
+# 🐍 Python / FastAPI Backend Ka Kachra
+**/__pycache__/
+**/*.py[cod]
+**/*.pyc
+**/venv/
+**/.venv/
+**/env/
