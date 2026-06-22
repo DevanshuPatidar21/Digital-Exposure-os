@@ -2,12 +2,12 @@
 .env
 .env.*
 
-# ⚛️ Node / React Frontend Ka Kachra
+# ⚛️ Node / React Frontend
 **/node_modules/
 **/dist/
 **/build/
 
-# 🐍 Python / FastAPI Backend Ka Kachra
+# 🐍 Python / FastAPI Backend 
 **/__pycache__/
 **/*.py[cod]
 **/*.pyc
